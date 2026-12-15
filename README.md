@@ -12,7 +12,7 @@ Open `index.html` in a browser.
 
 ## Publish with GitHub Pages
 1. Create a GitHub repository, e.g. `faruq-ecommerce-portfolio`.
-2. Upload the four files in this folder to the repository root.
+2. Upload index.html, styles.css, script.js, README.md, and the assets folder (including faruq.jpg) to the repository root.
 3. Open **Settings → Pages**.
 4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 5. GitHub will provide the published website URL.
