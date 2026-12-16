@@ -17,8 +17,6 @@
 .portrait-sticker{position:absolute;right:0;top:72px;background:#29271f;color:#f4eedf;padding:12px 15px;font:700 9px/1.6 Manrope;letter-spacing:.06em;transform:rotate(5deg);box-shadow:0 8px 20px #29271f20}
 @media(max-width:850px){.portrait-visual{transform:none}.portrait-frame{height:420px}}
 @media(max-width:680px){.portrait-visual{height:420px;margin-top:25px}.portrait-halo{width:300px;height:300px}.portrait-frame{width:min(310px,82%);height:390px}.portrait-note{left:0;bottom:35px}.portrait-sticker{right:0;top:35px}}
-
-/* Portfolio project screenshots */
 .work-image-wrap {
   width: 100%;
   aspect-ratio: 16 / 9;
