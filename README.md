@@ -25,3 +25,4 @@ Open `index.html` in a browser.
 - Review all profile details before publishing.
 
 Design palette: warm cream, muted yellow, soft beige and warm charcoal.
+Portfolio deployment refresh.
